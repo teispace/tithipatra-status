@@ -4,37 +4,40 @@
     "url": "https://tithipatra.com",
     "icon": "https://icons.duckduckgo.com/ip3/tithipatra.com.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 246,
-    "timeDay": 372,
-    "timeWeek": 758,
-    "timeMonth": 318,
+    "timeDay": 143,
+    "timeWeek": 715,
+    "timeMonth": 321,
     "timeYear": 246,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 0
+    }
   },
   {
     "name": "Website (www)",
     "url": "https://www.tithipatra.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.tithipatra.com.ico",
     "slug": "website-www",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 198,
-    "timeDay": 158,
-    "timeWeek": 458,
-    "timeMonth": 240,
-    "timeYear": 198,
+    "time": 199,
+    "timeDay": 204,
+    "timeWeek": 477,
+    "timeMonth": 245,
+    "timeYear": 199,
     "dailyMinutesDown": {
-      "2026-10-22": 1
+      "2026-10-22": 1,
+      "2026-12-20": 0
     }
   }
 ]
