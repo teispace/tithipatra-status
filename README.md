@@ -1,5 +1,10 @@
 # Tithipatra status
 
+> **Retired 2026-12-21.** [status.tithipatra.com](https://status.tithipatra.com) is now served by
+> the `tithipatra-watch` Worker in `teispace/tithipatra-infra` (`edge/watch`), from its checks every
+> minute (infra#108). GitHub's schedule ran this checker every 3 to 6 hours, so it showed stale
+> state. Its workflows are disabled; this repository keeps the history up to that date.
+
 Live checks of Tithipatra's public services, published at
 **[status.tithipatra.com](https://status.tithipatra.com)**.
 
